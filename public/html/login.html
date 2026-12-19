@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login Page</title>
+
+
+
+
+
+
+<link href="/css/app.css" rel="stylesheet"/><script src="/js/account.js" type="module"></script></head>
+<body>
+<div class="container">
+<div class="wrapper sign-in">
+<form action="#" autocomplete="on" class="site-form" id="loginForm">
+<h1 class="title">Sign in</h1>
+
+<label>
+<span class="zmdi zmdi-account"></span>
+<input autocomplete="username" id="usernameInput" maxlength="50" placeholder="Your name" required="" type="text"/>
+</label>
+<label>
+<span class="zmdi zmdi-lock"></span>
+<input autocomplete="current-password" id="passwordInput" maxlength="128" placeholder="Password" required="" type="password"/>
+<button aria-label="Show password" class="zmdi zmdi-eye" id="showButton" type="button">Show</button>
+</label>
+<input id="submitButton" type="submit" value="Log in"/>
+<p id="message" role="status"></p></form>
+<div style="margin-top: 20px">
+<a class="sign-link" href="index.html" style="margin-right: 25px">home</a>
+<a class="sign-link" href="register.html">Create an account</a>
+</div>
+
+</div>
+</div>
+</body>
+</html>
+

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Registration Page</title>
+
+
+
+
+
+
+<link href="/css/app.css" rel="stylesheet"/><script src="/js/account.js" type="module"></script></head>
+<body>
+<div class="container">
+<div class="wrapper">
+<h1 class="title">Registration Page</h1>
+<form action="#" autocomplete="on" class="site-form" id="registerForm">
+
+<label>
+<span class="zmdi zmdi-account"></span>
+<input autocomplete="username" id="usernameInput" maxlength="50" placeholder="Your name" required="" type="text"/>
+</label>
+<label>
+<span class="zmdi zmdi-lock"></span>
+<input autocomplete="new-password" id="passwordInput" maxlength="128" minlength="8" placeholder="Password (8+ characters)" required="" type="password"/>
+<button aria-label="Show password" class="zmdi zmdi-eye" id="showButton" type="button">Show</button>
+</label>
+<label class="custom-upload">
+<span class="zmdi zmdi-upload"></span>
+<span class="file-name">Avatar (optional, up to 2 MiB)</span>
+<input accept="image/jpeg,image/png,image/webp" id="uploadInput" type="file"/>
+</label>
+<input id="submitButton" type="submit" value="Register"/>
+<p id="message" role="status"></p></form>
+<div style="margin-top: 20px">
+<a class="sign-link" href="index.html" style="margin-right: 25px">home</a>
+<a class="sign-link" href="login.html">I am already member</a>
+</div>
+
+</div>
+</div>
+</body>
+</html>
+

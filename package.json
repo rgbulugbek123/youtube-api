@@ -1,0 +1,22 @@
+{
+  "name": "video-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local video catalog REST API with SQLite and interactive Swagger documentation.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "file-type": "21.3.4",
+    "jsonwebtoken": "9.0.3",
+    "multer": "2.5.0",
+    "swagger-ui-dist": "5.36.0"
+  }
+}

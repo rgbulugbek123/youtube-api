@@ -1,0 +1,31 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f5f5f1;color:#25332b;font:16px/1.5 system-ui,sans-serif}
+a {color:#18503e;text-underline-offset:.2em}
+button,input {font:inherit}
+button,input[type=submit] {cursor:pointer}
+button,a,input {touch-action:manipulation}
+button,input[type=submit] {border:1px solid #b7c7bf;border-radius:.4rem;background:white;color:#214332;padding:.4rem .8rem}
+input:not([type=submit]) {border:1px solid #a4b0a8;border-radius:.4rem;padding:.6rem;max-width:100%}
+.container {max-width:84rem;margin:auto;padding:0 clamp(1rem,4vw,4rem) 3rem}
+.header,.header-left,.header-right,.search-box,.iframe-footer,.channel button,.channel a {display:flex;align-items:center;gap:.75rem}
+.header {padding:1rem 0;border-bottom:1px solid #cbd4ca;justify-content:space-between;flex-wrap:wrap}
+.header button svg {vertical-align:middle}
+.main {display:flex;align-items:flex-start;gap:2rem;padding-top:1.5rem}
+.left-menu-wrapper {min-width:11rem}
+.iframes-wrapper,.admin-wrapper {flex:1;min-width:0}
+ul {list-style:none;margin:0;padding:0}
+.iframes-list,.videos-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.2rem}
+.iframe,.videos-list li,.wrapper {padding:1.2rem;border-radius:.7rem;border:1px solid #d2d9d1;background:#fff}
+.wrapper {max-width:32rem;margin:2rem auto}
+.main>.wrapper {margin:0;flex:0 1 24rem}
+.site-form,.site-form label,.videos-list li {display:grid;gap:.7rem}
+.site-form label:has(#showButton) {grid-template-columns:1fr auto}
+.zmdi:empty {display:none}
+.channel button,.channel a {margin:.4rem 0;width:100%;padding:.4rem .6rem}
+.channel.active {border-left:3px solid #257551}
+h1 {font-size:1.45rem} h2,h3 {margin:.3rem 0;font-size:1.05rem}
+video {width:100%;aspect-ratio:16/9;background:#17201b;border-radius:.4rem}
+.avatar-img {width:32px;height:32px;border-radius:50%;object-fit:cover}
+.download,time {display:block;font-size:.9rem}
+#message:empty {display:none}
+@media(max-width:720px){.main{display:block}.main>.wrapper{margin-bottom:1rem}.search-box{order:3;width:100%}.search-input{flex:1}.left-menu-wrapper{margin-bottom:1rem}}
